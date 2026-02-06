@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/bittmoon/job-application-tracker.git/static/css/main.3c53119c.css",
+    "main.js": "/bittmoon/job-application-tracker.git/static/js/main.5ee1f92a.js",
+    "index.html": "/bittmoon/job-application-tracker.git/index.html",
+    "main.3c53119c.css.map": "/bittmoon/job-application-tracker.git/static/css/main.3c53119c.css.map",
+    "main.5ee1f92a.js.map": "/bittmoon/job-application-tracker.git/static/js/main.5ee1f92a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3c53119c.css",
+    "static/js/main.5ee1f92a.js"
+  ]
+}
